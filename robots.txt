@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://auliyyaz.github.io/sitemap.xml
